@@ -20,7 +20,7 @@ export default function Home() {
               About
             </span>
             <h1 className="text-lg md:text-3xl font-medium leading-relaxed text-gray-200">
-              A Software developer with expertise in <span className="text-white font-bold">ReactJS & Java</span>, complemented by strong <span className="text-white font-bold">Python</span> skills. Specialized in crafting intuitive UI/UX designs.
+              Full-Stack Software Engineer II skilled in <span className="text-white font-bold">ReactJS, Java & Python</span>, with a strong focus on AI-driven innovation.
             </h1>
           </div>
         </div>
@@ -98,16 +98,29 @@ export default function Home() {
               <div className="flex justify-between items-start mb-1">
                 <div>
                   <h3 className="text-xl font-bold text-white group-hover/item:text-[#ff6522] transition-colors">Software Engineer 2</h3>
+                  <p className="text-gray-200  font-bold text-m">PUMA</p>
+                </div>
+                <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2026 - Present</span>
+              </div>
+              <p className="text-gray-400 text-sm leading-relaxed max-w-md">Engineered scalable ReactJS, NodeJS and GraphQL, boosting UI performance by 35%, cutting API latency by 40%, and accelerating data by 50% through SFCC</p>
+            </div>
+
+            <div className="w-full h-px bg-white/5"></div>
+            {/* Job 2 */}
+            <div className="group/item transition-all duration-300 hover:translate-x-2 group-hover/list:opacity-40 group-hover/list:hover:opacity-100">
+              <div className="flex justify-between items-start mb-1">
+                <div>
+                  <h3 className="text-xl font-bold text-white group-hover/item:text-[#ff6522] transition-colors">Software Engineer 2</h3>
                   <p className="text-gray-200  font-bold text-m">Lloyds Banking Group</p>
                 </div>
-                <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2025 - Present</span>
+                <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2025 - 2026</span>
               </div>
               <p className="text-gray-400 text-sm leading-relaxed max-w-md">Engineered scalable React and Spring Boot modules, boosting UI performance by 35%, cutting API latency by 40%, and accelerating deployments by 50% through Azure DevOps CI/CD.</p>
             </div>
 
             <div className="w-full h-px bg-white/5"></div>
 
-            {/* Job 2 */}
+            {/* Job 3 */}
             <div className="group/item transition-all duration-300 hover:translate-x-2 group-hover/list:opacity-40 group-hover/list:hover:opacity-100">
               <div className="flex justify-between items-start mb-1">
                 <div>
@@ -117,20 +130,6 @@ export default function Home() {
                 <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2022 - 2025</span>
               </div>
               <p className="text-gray-400 text-sm max-w-md">Led full-stack development of a banking loan management SPA, improving client satisfaction by 60%, boosting API performance by 45%, and saving 40% analyst time through optimized workflows.</p>
-            </div>
-
-            <div className="w-full h-px bg-white/5"></div>
-
-            {/* Job 3 */}
-            <div className="group/item transition-all duration-300 hover:translate-x-2 group-hover/list:opacity-40 group-hover/list:hover:opacity-100">
-              <div className="flex justify-between items-start mb-1">
-                <div>
-                  <h3 className="text-xl font-bold text-white group-hover/item:text-[#ff6522] transition-colors">FullStack Developer Intern</h3>
-                  <p className="text-gray-200  font-bold text-m">Virtusa</p>
-                </div>
-                <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2022</span>
-              </div>
-              <p className="text-gray-400 text-sm max-w-md">Built reusable export components and refactored legacy code, cutting manual effort by 50%, and improving module load times.</p>
             </div>
           </div>
         </div>
