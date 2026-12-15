@@ -31,7 +31,7 @@ export default function Home() {
           <div className="relative mb">
             {/* REVERTED SIZE: w-32 h-40 (Mobile) | md:w-60 md:h-55 (Desktop) */}
             <div className="w-80 h-44 md:w-60 md:h-55 rounded-[1.4rem] overflow-hidden transition-transform duration-500 relative">
-              <div className="w-full h-full bg-cover bg-center" style={{ backgroundImage: "url('https://akshatjalan.github.io/devfolio/images/MyPic.png')" }}></div>
+              <div className="w-full h-full bg-cover bg-center" style={{ backgroundImage: "url('https://akshatjalan.github.io/devfolio/images/PortfolioPic.PNG')" }}></div>
             </div>
           </div>
 
