@@ -20,7 +20,7 @@ export default function Home() {
               About
             </span>
             <h1 className="text-lg md:text-3xl font-medium leading-relaxed text-gray-200">
-              Full-Stack Software Engineer II skilled in <span className="text-white font-bold">ReactJS, Java & Python</span>, with a strong focus on AI-driven innovation.
+              A Software Engineer II with expertise in <span className="text-white font-bold">ReactJS</span> & <span className="text-white font-bold">Java</span>, complemented by strong Python skills. Specialized in leveraging AI tools & technologies.
             </h1>
           </div>
         </div>
@@ -129,7 +129,7 @@ export default function Home() {
                 </div>
                 <span className="text-gray-400 text-xs bg-white/5 px-2 py-1 rounded border border-white/5">2022 - 2025</span>
               </div>
-              <p className="text-gray-400 text-sm max-w-md">Led full-stack development of a banking loan management SPA, improving client satisfaction by 60%, boosting API performance by 45%, and saving 40% analyst time through optimized workflows.</p>
+              <p className="text-gray-400 text-sm max-w-md">Led full-stack development of a loan management SPA, improving client satisfaction & boosting API performance by 45%.</p>
             </div>
           </div>
         </div>
